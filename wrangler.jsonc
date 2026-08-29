@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "interactive-llm-demos",
+  "name": "llm-demos",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-08-29",
   "compatibility_flags": ["nodejs_compat"],
