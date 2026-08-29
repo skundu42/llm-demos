@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Interactive LLM Demos</title>
+  <rect width="64" height="64" fill="#182428"/>
+  <path d="M14 15h11v11H14zm17 0h11v11H31zM14 33h11v11H14z" fill="#fffefa"/>
+  <path d="M31 33h11v11H31z" fill="#ec5b38"/>
+  <path d="M46 21v22c0 5-4 8-9 8H20" fill="none" stroke="#92c9bd" stroke-width="3"/>
+  <path d="m20 46-7 5 7 5" fill="none" stroke="#92c9bd" stroke-width="3"/>
+</svg>

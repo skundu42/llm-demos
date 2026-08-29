@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SiteLogo } from "@/components/site-logo";
 
 const demos = [
   ["All demos", "/"],
@@ -11,7 +12,7 @@ export function AppHeader() {
   return (
     <header className="topbar">
       <Link className="brand" href="/" aria-label="Interactive LLM Demos home">
-        <span className="brand-mark">LLM</span>
+        <SiteLogo />
         <span>Interactive LLM Demos</span>
       </Link>
       <nav aria-label="AI visualizations">
